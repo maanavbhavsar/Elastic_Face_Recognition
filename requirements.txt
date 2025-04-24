@@ -1,0 +1,10 @@
+# Web Tier
+flask>=2.0.0
+
+# Common (Web + App Tier)
+boto3>=1.26.0
+
+# App Tier (face recognition model - install on EC2 AMI)
+# torch
+# torchvision
+# torchaudio
