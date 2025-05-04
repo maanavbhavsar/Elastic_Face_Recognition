@@ -1,5 +1,7 @@
 # Elastic Face Recognition
 
+**Repository**: [https://github.com/maanavbhavsar/Elastic_Face_Recognition](https://github.com/maanavbhavsar/Elastic_Face_Recognition)
+
 A multi-tier cloud application for face recognition using AWS IaaS. Built for CSE 546 Cloud Computing (Spring 2024). The system accepts image uploads, performs ML-based face recognition, and autoscales App Tier EC2 instances based on demand.
 
 ## Architecture
